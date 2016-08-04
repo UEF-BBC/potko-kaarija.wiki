@@ -18,7 +18,7 @@ Pötkökäärijän toimintaperiaate:
 
 ![Yleiskuvat käärijästä](Images/yleiskuva.png)  
 
-![Yleiskuvat käärijästä](https://www.dropbox.com/s/ii3ekvfvav1jrbm/yleiskuva.jpg?dl=0)  
+![Yleiskuvat käärijästä](https://www.dropbox.com/s/ii3ekvfvav1jrbm/yleiskuva.jpg)  
 
 
 Tietoja käärijästä: 80-luvun ihme, johon on itse asennettu polttomoottori, hydraulipumppu ja ohjaushanikat. Alunperin siis kytketty traktorin hydraulijärjestelmään ja ohjattu traktorin vivuilla.  
