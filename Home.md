@@ -15,6 +15,9 @@ Pötkökäärijän toimintaperiaate:
 4. Kun useampia paaleja on kertynyt peräkkäin ensimmäinen laskeutuu maahan rullia pitkin. Käärijä alkaa työntämään itseään eteenpäin kun paalit eivät liu'u maata pitkin.
 
 ![Yleiskuvat käärijästä](Images/yleiskuva.jpg)  
+
+![Yleiskuvat käärijästä](Images/yleiskuva.png)  
+
 Tietoja käärijästä: 80-luvun ihme, johon on itse asennettu polttomoottori, hydraulipumppu ja ohjaushanikat. Alunperin siis kytketty traktorin hydraulijärjestelmään ja ohjattu traktorin vivuilla.  
 Lopputuloksena saadaan pitkä pötkö rehua. Muovia säästyy noin puolet verrattuna yksittäisiin paaleihin, koska jokaisen paalin päätyyn ei tarvitse kääriä muovia.
 
