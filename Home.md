@@ -18,6 +18,9 @@ Pötkökäärijän toimintaperiaate:
 
 ![Yleiskuvat käärijästä](Images/yleiskuva.png)  
 
+![Yleiskuvat käärijästä](https://www.dropbox.com/s/ii3ekvfvav1jrbm/yleiskuva.jpg?dl=0)  
+
+
 Tietoja käärijästä: 80-luvun ihme, johon on itse asennettu polttomoottori, hydraulipumppu ja ohjaushanikat. Alunperin siis kytketty traktorin hydraulijärjestelmään ja ohjattu traktorin vivuilla.  
 Lopputuloksena saadaan pitkä pötkö rehua. Muovia säästyy noin puolet verrattuna yksittäisiin paaleihin, koska jokaisen paalin päätyyn ei tarvitse kääriä muovia.
 
