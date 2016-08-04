@@ -31,6 +31,7 @@ Osat
 * Käärijää pyöritetään hydraulimoottorilla, joka pyörittää renkasta, joka pyörittää käärijää. Muovi kääriytyy muovirullasta paalin ympärille kun käärijä pyörii.
 
 ![Sylinteri](Images/hydraulityontaja.jpg)  
+
 ![Käärijä](Images/Kaarija.jpg)  
 
 
